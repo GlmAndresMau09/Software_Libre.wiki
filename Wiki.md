@@ -25,8 +25,9 @@ Andres Topon````### `_![](‪D:\ARCHIVOS_s\SL\proyecto\Captura.PNG)_`````
 estudiante de Ingenieria en Ciencias de la Computacion
 
 Martin Martinez
-
+*estudiante de Ingenieria en Ciencias de la Computacion
 Marjorie Lasluisa
+*estudiante de Ingenieria en Ciencias de la Computacion
 
 
 
