@@ -1,4 +1,4 @@
-Welcome to the Software_Libre wiki!
+``Welcome to the Software_Libre wiki!
 
 
 
@@ -29,6 +29,7 @@ Martin Martinez
 Marjorie Lasluisa
 *estudiante de Ingenieria en Ciencias de la Computacion
 
-![](‪D:\ARCHIVOS_s\SL\proyecto\Captura.PNG)
+![cap](‪D:\ARCHIVOS_s\SL\proyecto\Captura.PNG)
 
 
+![agdfgd](‪D:\ARCHIVOS_s\SL\proyecto\Captura.PNG)
