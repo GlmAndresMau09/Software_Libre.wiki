@@ -14,3 +14,9 @@ Team:
 Andres Topon````### `_![](‪D:\ARCHIVOS_s\SL\proyecto\Captura.PNG)_`````
 estudiante de Ingenieria en Ciencias de la Computacion
 
+Martin Martinez
+
+Marjorie Lasluisa
+
+
+
