@@ -29,5 +29,6 @@ Martin Martinez
 Marjorie Lasluisa
 *estudiante de Ingenieria en Ciencias de la Computacion
 
+![](‪D:\ARCHIVOS_s\SL\proyecto\Captura.PNG)
 
 
