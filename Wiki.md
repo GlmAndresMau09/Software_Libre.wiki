@@ -16,6 +16,9 @@ Características
     *Permanece “abierta” todo el día. Se puede vender durante los 365 días del año.
     *Permite llegar a más clientes (amplía el mercado si es que se puede enviar el producto).
     *Reduce costos. Comparada con una tienda física los costos son mucho menores.
+
+
+<img src="/docs/logo.png" alt="My cool logo"/>
     *Incluyen un sistema de registro de usuario.
     *Incluyen un sistema de calificación. Los usuarios clasifican al vendedor sobre el producto, tiempos de entrega, etc. determinando el grado de         confianza del vendedor y la calidad del producto/servicio.
 
