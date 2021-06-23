@@ -17,6 +17,9 @@ Características
     *Permite llegar a más clientes (amplía el mercado si es que se puede enviar el producto).
     *Reduce costos. Comparada con una tienda física los costos son mucho menores.
 
+<img src="D:\Descargas(D)\leo.jpg" />
+‪
+
 
 <img src="/docs/logo.png" alt="My cool logo"/>
     *Incluyen un sistema de registro de usuario.
