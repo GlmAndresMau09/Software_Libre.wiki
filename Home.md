@@ -1,14 +1,82 @@
-<img src="/docs/logo.png" alt="My cool logo"/>
-# My cool project and above is the logo of it
+# Software_Libre
+ProyectoSL
 
-<dl>
-  <dt>Definition list</dt>
-  <dd>Is something people use sometimes.</dd>
+Una tienda virtual diseñado especialmente para vender productos 
+u ofrecer servicios mediante el comercio electrónico
 
-  <dt>Markdown in HTML</dt>
-  <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
-</dl>
 
-![stack Overflow](http://lmsotfy.com/so.png)
+## Comenzando 🚀
 
-<img src="https://cloud.githubusercontent.com/assets/4307137/10105283/251b6868-63ae-11e5-9918-b789d9d682ec.png" width="15%"></img> <img src="https://cloud.githubusercontent.com/assets/4307137/10105290/2a183f3a-63ae-11e5-9380-50d9f6d8afd6.png" width="15%"></img> <img src="https://cloud.githubusercontent.com/assets/4307137/10105284/26aa7ad4-63ae-11e5-88b7-bc523a095c9f.png" width="15%"></img> <img src="https://cloud.githubusercontent.com/assets/4307137/10105288/28698fae-63ae-11e5-8ba7-a62360a8e8a7.png" width="15%"></img> <img src="https://cloud.githubusercontent.com/assets/4307137/10105283/251b6868-63ae-11e5-9918-b789d9d682ec.png" width="15%"></img> <img src="https://cloud.githubusercontent.com/assets/4307137/10105290/2a183f3a-63ae-11e5-9380-50d9f6d8afd6.png" width="15%"></img> 
+_Estas instrucciones te permitirán obtener una copia del proyecto en funcionamiento en tu máquina local para propósitos de desarrollo y pruebas._
+
+
+### Pre-requisitos 📋
+
+*Eclipse
+*jdk java
+
+
+### Instalación 🔧
+
+Derscargar el zip del programa ProyectoSL en tu computadora
+
+```
+Software_Libre
+```
+
+Importa el programa desde Eclipse 
+
+```
+Software_Libre
+```
+
+
+
+## Ejecutando las pruebas ⚙️
+
+_Explica como ejecutar las pruebas automatizadas para este sistema_
+
+### Analice las pruebas end-to-end 🔩
+
+Colacate en el archivo main que se desplega despues de subir el archivo descargado a Eclipse
+
+```
+main
+```
+
+### Y las pruebas de estilo de codificación ⌨️
+
+presiona Run y el programa se ejecutara desplegando 
+los productos que se ofrecen.
+
+```
+menu de inicio
+```
+
+## Despliegue 📦
+
+_Agrega notas adicionales sobre como hacer deploy_
+
+## Construido con 🛠️
+
+* [Eclipse](https://www.eclipse.org/downloads/) - El framework web usado
+* [jdk](https://www.oracle.com/java/technologies/javase-downloads.html) - Manejador de dependencias
+
+
+## Contribuyendo 🖇️
+
+Por favor lee el [CONTRIBUTING.md](https://gist.github.com/villanuevand/xxxxxx) para detalles de nuestro código de conducta, y el proceso para enviarnos pull requests.
+
+## Wiki 📖
+
+Puedes encontrar mucho más de cómo utilizar este proyecto en nuestra [Wiki](https://github.com/GlmAndresMau09/Software_Libre/wiki/Wiki)
+
+## Versionado 📌
+
+Usamos [SemVer](http://semver.org/) para el versionado. Para todas las versiones disponibles, mira los [tags en este repositorio](https://github.com/tu/proyecto/tags).
+
+## Autores ✒️
+
+* **Andrés Topon** - *Trabajo Inicial* - [GlmAndresMau09](https://github.com/villanuevand)
+* **Martin Martines** - *Documentación* - [marxt](#fulanito-de-tal)
+* **
